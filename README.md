@@ -9,7 +9,7 @@ Trường Đại học Công nghệ, Đại học Quốc gia Hà Nội<br>
 | Nguyễn Trung Minh Tuấn | 24022925 | Thiết kế đường dữ liệu, ALU, tập thanh ghi và bộ nhớ. Tích hợp hệ thống và triển khai trên ZedBoard. | 50% |
 | Tường Thanh Tú | 24022921 | Thiết kế bộ điều khiển, giải mã lệnh và xử lý cờ trạng thái. Viết chương trình hợp ngữ, testbench và chạy mô phỏng. | 50% |
 
-[Mã nguồn trên GitHub](https://github.com/tuan1111nc/ARM32-ZedBoard) · [Báo cáo PDF](report/24022925%20Nguy%E1%BB%85n%20Trung%20Minh%20Tu%E1%BA%A5n%2024022921%20T%C6%B0%E1%BB%9Dng%20Thanh%20T%C3%BA.pdf) · [Sơ đồ CPU](docs/rtl_cpu.pdf) · [Dạng sóng mô phỏng](report/waveform/) · [Video chạy từng lệnh](report/minhchung/video.mp4)
+[Mã nguồn trên GitHub](https://github.com/tuan1111nc/ARM32-Single-Cycle) · [Báo cáo PDF](report/24022925%20Nguy%E1%BB%85n%20Trung%20Minh%20Tu%E1%BA%A5n%2024022921%20T%C6%B0%E1%BB%9Dng%20Thanh%20T%C3%BA.pdf) · [Sơ đồ CPU](docs/rtl_cpu.pdf) · [Dạng sóng mô phỏng](report/waveform/) · [Video chạy từng lệnh](report/minhchung/video.mp4)
 
 Lõi CPU 32 bit thực thi một tập con của ARM A32 trên phần logic khả trình của Zynq XC7Z020. Thiết kế dùng VHDL và chạy ở **25 MHz**. Chương trình mẫu gồm 25 từ lệnh, duyệt dãy `3, 7, 2, 8, 5, 4, 6, 1` để tính tổng và đếm số phần tử lẻ, chẵn.
 
@@ -20,7 +20,7 @@ Lõi CPU 32 bit thực thi một tập con của ARM A32 trên phần logic kh�
 Tải dự án bằng **Code → Download ZIP** rồi giải nén, hoặc chạy lệnh sau.
 
 ```powershell
-git clone https://github.com/tuan1111nc/ARM32-ZedBoard.git
+git clone https://github.com/tuan1111nc/ARM32-Single-Cycle.git
 ```
 
 Mở thư mục chứa `README.md` và `project/`. Dự án đã có sẵn [ảnh ROM](rtl/rom_image.vhd) của chương trình mẫu. Chỉ cần Python khi muốn dịch lại hợp ngữ.
