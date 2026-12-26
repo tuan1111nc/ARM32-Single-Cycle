@@ -1,11 +1,15 @@
-# Bộ vi xử lý ARM đơn chu kỳ trên ZedBoard
+# Bộ vi xử lý ARM 32 bit đơn chu kỳ trên ZedBoard
 
-**ELT3290 · Thiết kế số và vi xử lý**  
-**Sinh viên thực hiện** · Nguyễn Trung Minh Tuấn và Tường Thanh Tú  
-**Giảng viên hướng dẫn** · TS. Nguyễn Kiêm Hùng và Nguyễn Ngọc Quang  
-Trường Đại học Công nghệ, Đại học Quốc gia Hà Nội
+**ELT3290 · Thiết kế số và vi xử lý**<br>
+Trường Đại học Công nghệ, Đại học Quốc gia Hà Nội<br>
+**Giảng viên hướng dẫn** · TS. Nguyễn Kiêm Hùng và Nguyễn Ngọc Quang
 
-[Báo cáo PDF](report/24022925%20Nguy%E1%BB%85n%20Trung%20Minh%20Tu%E1%BA%A5n%2024022921%20T%C6%B0%E1%BB%9Dng%20Thanh%20T%C3%BA.pdf) · [Sơ đồ CPU](docs/rtl_cpu.pdf) · [Dạng sóng mô phỏng](report/waveform/) · [Video chạy từng lệnh](report/minhchung/video.mp4)
+| Thành viên | MSSV | Nhiệm vụ | Tỷ lệ |
+|---|---|---|---:|
+| Nguyễn Trung Minh Tuấn | 24022925 | Thiết kế đường dữ liệu, ALU, tập thanh ghi và bộ nhớ. Tích hợp hệ thống và triển khai trên ZedBoard. | 50% |
+| Tường Thanh Tú | 24022921 | Thiết kế bộ điều khiển, giải mã lệnh và xử lý cờ trạng thái. Viết chương trình hợp ngữ, testbench và chạy mô phỏng. | 50% |
+
+[Mã nguồn trên GitHub](https://github.com/tuan1111nc/ARM32-ZedBoard) · [Báo cáo PDF](report/24022925%20Nguy%E1%BB%85n%20Trung%20Minh%20Tu%E1%BA%A5n%2024022921%20T%C6%B0%E1%BB%9Dng%20Thanh%20T%C3%BA.pdf) · [Sơ đồ CPU](docs/rtl_cpu.pdf) · [Dạng sóng mô phỏng](report/waveform/) · [Video chạy từng lệnh](report/minhchung/video.mp4)
 
 Lõi CPU 32 bit thực thi một tập con của ARM A32 trên phần logic khả trình của Zynq XC7Z020. Thiết kế dùng VHDL và chạy ở **25 MHz**. Chương trình mẫu gồm 25 từ lệnh, duyệt dãy `3, 7, 2, 8, 5, 4, 6, 1` để tính tổng và đếm số phần tử lẻ, chẵn.
 
@@ -13,9 +17,15 @@ Lõi CPU 32 bit thực thi một tập con của ARM A32 trên phần logic kh�
 
 ## 1. Chạy mô phỏng trong Vivado
 
-Dự án đã có sẵn [ảnh ROM](rtl/rom_image.vhd) của chương trình mẫu. Chỉ cần Python khi muốn dịch lại hợp ngữ.
+Tải dự án bằng **Code → Download ZIP** rồi giải nén, hoặc chạy lệnh sau.
 
-1. Dùng **Vivado 2022.2** có hỗ trợ Zynq-7000. Trên Windows, nên giải nén toàn bộ thư mục `ARM32` vào đường dẫn ngắn, không dấu và có quyền ghi. Giữ nguyên vị trí tương đối giữa các thư mục.
+```powershell
+git clone https://github.com/tuan1111nc/ARM32-ZedBoard.git
+```
+
+Mở thư mục chứa `README.md` và `project/`. Dự án đã có sẵn [ảnh ROM](rtl/rom_image.vhd) của chương trình mẫu. Chỉ cần Python khi muốn dịch lại hợp ngữ.
+
+1. Dùng **Vivado 2022.2** có hỗ trợ Zynq-7000. Trên Windows, đặt toàn bộ dự án trong thư mục có đường dẫn ngắn, không dấu và có quyền ghi. Giữ nguyên vị trí tương đối giữa các thư mục.
 2. Mở [project/arm32.xpr](project/arm32.xpr). Kiểm tra mô-đun tổng hợp là `zed_top`, mô-đun mô phỏng là `top_tb` và mã linh kiện là `xc7z020clg484-1`.
 3. Chọn **Run Simulation → Run Behavioral Simulation**. Dự án mặc định chạy 4 µs. Trong **Tcl Console**, tìm bốn dòng `STORE` theo thứ tự dưới đây và thông báo `PASS top_tb`.
 
