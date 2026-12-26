@@ -5,7 +5,7 @@
 **Giảng viên hướng dẫn** · TS. Nguyễn Kiêm Hùng và Nguyễn Ngọc Quang  
 Trường Đại học Công nghệ, Đại học Quốc gia Hà Nội
 
-[Báo cáo PDF](report/2402925%20Nguy%E1%BB%85n%20Trung%20Minh%20Tu%E1%BA%A5n%2024022921%20T%C6%B0%E1%BB%9Dng%20Thanh%20T%C3%BA.pdf) · [Sơ đồ CPU](docs/rtl_cpu.pdf) · [Dạng sóng mô phỏng](report/waveform/) · [Video chạy từng lệnh](report/minhchung/video.mp4)
+[Báo cáo PDF](report/24022925%20Nguy%E1%BB%85n%20Trung%20Minh%20Tu%E1%BA%A5n%2024022921%20T%C6%B0%E1%BB%9Dng%20Thanh%20T%C3%BA.pdf) · [Sơ đồ CPU](docs/rtl_cpu.pdf) · [Dạng sóng mô phỏng](report/waveform/) · [Video chạy từng lệnh](report/minhchung/video.mp4)
 
 Lõi CPU 32 bit thực thi một tập con của ARM A32 trên phần logic khả trình của Zynq XC7Z020. Thiết kế dùng VHDL và chạy ở **25 MHz**. Chương trình mẫu gồm 25 từ lệnh, duyệt dãy `3, 7, 2, 8, 5, 4, 6, 1` để tính tổng và đếm số phần tử lẻ, chẵn.
 
