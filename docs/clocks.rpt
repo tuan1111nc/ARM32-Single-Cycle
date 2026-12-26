@@ -1,0 +1,51 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
+| Date         : Wed Dec 23 15:55:43 2026
+| Host         : DESKTOP-6TH0UTJ running 64-bit major release  (build 9200)
+| Command      : report_clocks -file reports/clocks.rpt
+| Design       : zed_top
+| Device       : 7z020-clg484
+| Speed File   : -1  PRODUCTION 1.12 2019-11-22
+------------------------------------------------------------------------------------
+
+Clock Report
+
+
+Attributes
+  P: Propagated
+  G: Generated
+  A: Auto-derived
+  R: Renamed
+  V: Virtual
+  I: Inverted
+  S: Pin phase-shifted with Latency mode
+
+Clock   Period(ns)  Waveform(ns)    Attributes  Sources
+clk100  10.000      {0.000 5.000}   P           {clk100}
+cpu25   40.000      {0.000 20.000}  P,G         {cpu_clock/O}
+
+
+====================================================
+Generated Clocks
+====================================================
+
+Generated Clock     : cpu25
+Master Source       : clk100
+Master Clock        : clk100
+Divide By           : 4
+Generated Sources   : {cpu_clock/O}
+
+
+
+====================================================
+User Uncertainty
+====================================================
+
+
+
+====================================================
+User Jitter
+====================================================
+
+

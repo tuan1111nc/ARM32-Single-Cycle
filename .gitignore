@@ -1,0 +1,10 @@
+/project/arm32.cache/
+/project/arm32.hw/
+/project/arm32.ip_user_files/
+/project/arm32.runs/
+/project/arm32.sim/
+/project/arm32.gen/
+.Xil/
+__pycache__/
+*.jou
+/project/*.log

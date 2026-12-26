@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/7560/AppData/Local/Temp/arm32_sdofdy68/tb/board_tb.v" into library work
+INFO: [VRFC 10-311] analyzing module board_tb
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Xilinx/Vivado/2022.2/data/verilog/src/glbl.v" into library work
+INFO: [VRFC 10-311] analyzing module glbl

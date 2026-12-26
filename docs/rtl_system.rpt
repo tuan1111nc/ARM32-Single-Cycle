@@ -1,0 +1,17 @@
+Property          Type    Read-only  Value
+CLASS             string  true       cell
+FILE_NAME         string  true       C:/Users/7560/AppData/Local/Temp/arm32_sdofdy68/rtl/zed_top.vhd
+IS_BLACKBOX       bool    true       0
+IS_BOUNDARY_INST  bool    true       0
+IS_DEBUGGABLE     bool    true       0
+IS_MATCHED        bool    true       0
+IS_ORIG_CELL      bool    true       1
+IS_PRIMITIVE      bool    true       0
+IS_REUSED         bool    true       0
+IS_SEQUENTIAL     bool    true       0
+LINE_NUMBER       int     true       50
+NAME              string  true       system_i
+ORIG_REF_NAME     string  true       top
+PRIMITIVE_COUNT   int     true       680
+REF_NAME          string  true       top
+REUSE_STATUS      enum    true       

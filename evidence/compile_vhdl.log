@@ -1,0 +1,30 @@
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/7560/AppData/Local/Temp/arm32_sdofdy68/rtl/rom_image.vhd" into library work
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/7560/AppData/Local/Temp/arm32_sdofdy68/rtl/alu.vhd" into library work
+INFO: [VRFC 10-3107] analyzing entity 'alu'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/7560/AppData/Local/Temp/arm32_sdofdy68/rtl/extend.vhd" into library work
+INFO: [VRFC 10-3107] analyzing entity 'extend'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/7560/AppData/Local/Temp/arm32_sdofdy68/rtl/regfile.vhd" into library work
+INFO: [VRFC 10-3107] analyzing entity 'regfile'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/7560/AppData/Local/Temp/arm32_sdofdy68/rtl/controller.vhd" into library work
+INFO: [VRFC 10-3107] analyzing entity 'controller'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/7560/AppData/Local/Temp/arm32_sdofdy68/rtl/datapath.vhd" into library work
+INFO: [VRFC 10-3107] analyzing entity 'datapath'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/7560/AppData/Local/Temp/arm32_sdofdy68/rtl/arm.vhd" into library work
+INFO: [VRFC 10-3107] analyzing entity 'arm'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/7560/AppData/Local/Temp/arm32_sdofdy68/rtl/memory.vhd" into library work
+INFO: [VRFC 10-3107] analyzing entity 'imem'
+INFO: [VRFC 10-3107] analyzing entity 'dmem'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/7560/AppData/Local/Temp/arm32_sdofdy68/rtl/top.vhd" into library work
+INFO: [VRFC 10-3107] analyzing entity 'top'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/7560/AppData/Local/Temp/arm32_sdofdy68/rtl/zed_top.vhd" into library work
+INFO: [VRFC 10-3107] analyzing entity 'zed_top'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/7560/AppData/Local/Temp/arm32_sdofdy68/tb/unit_tb.vhd" into library work
+INFO: [VRFC 10-3107] analyzing entity 'unit_tb'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/7560/AppData/Local/Temp/arm32_sdofdy68/tb/conditions_tb.vhd" into library work
+INFO: [VRFC 10-3107] analyzing entity 'conditions_tb'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/7560/AppData/Local/Temp/arm32_sdofdy68/tb/top_tb.vhd" into library work
+INFO: [VRFC 10-3107] analyzing entity 'top_tb'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/7560/AppData/Local/Temp/arm32_sdofdy68/tb/step_tb.vhd" into library work
+INFO: [VRFC 10-3107] analyzing entity 'step_tb'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/7560/AppData/Local/Temp/arm32_sdofdy68/tb/array_tb.vhd" into library work
+INFO: [VRFC 10-3107] analyzing entity 'array_tb'

@@ -1,0 +1,25 @@
+Vivado Simulator v2022.2
+Copyright 1986-1999, 2001-2022 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2022.2/bin/unwrapped/win64.o/xelab.exe -debug typical -timescale 1ns/1ps -L unisim -L unisims_ver -L secureip work.top_tb -s top_tb_sim 
+Multi-threading is on. Using 14 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling package work.rom_image
+Compiling architecture rtl of entity work.imem [imem_default]
+Compiling architecture rtl of entity work.controller [controller_default]
+Compiling architecture rtl of entity work.regfile [regfile_default]
+Compiling architecture rtl of entity work.extend [extend_default]
+Compiling architecture rtl of entity work.alu [alu_default]
+Compiling architecture rtl of entity work.datapath [datapath_default]
+Compiling architecture structural of entity work.arm [arm_default]
+Compiling architecture rtl of entity work.dmem [dmem_default]
+Compiling architecture structural of entity work.top [top_default]
+Compiling architecture verify of entity work.top_tb
+Built simulation snapshot top_tb_sim

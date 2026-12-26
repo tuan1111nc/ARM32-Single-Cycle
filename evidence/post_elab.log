@@ -1,0 +1,72 @@
+Vivado Simulator v2022.2
+Copyright 1986-1999, 2001-2022 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2022.2/bin/unwrapped/win64.o/xelab.exe -debug typical -timescale 1ns/1ps -L simprims_ver -L secureip -f annotate.f -transport_int_delays -pulse_r 0 -pulse_int_r 0 -pulse_e 0 -pulse_int_e 0 routed.board_tb routed.glbl -s post_sim 
+Multi-threading is on. Using 14 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+INFO: [XSIM 43-3451] SDF backannotation process started with SDF file "evidence/zed.sdf", for root module "/board_tb/dut".
+INFO: [XSIM 43-3452] SDF backannotation was successful for SDF file "evidence/zed.sdf", for root module "/board_tb/dut".
+Time Resolution for simulation is 1ps
+Compiling module simprims_ver.IBUF
+Compiling module simprims_ver.BUFG
+Compiling module simprims_ver.LUT4
+Compiling module simprims_ver.LUT6
+Compiling module simprims_ver.x_lut1_mux2
+Compiling module simprims_ver.LUT1
+Compiling module simprims_ver.LUT5
+Compiling module simprims_ver.FDRE_default
+Compiling module simprims_ver.CARRY4
+Compiling module simprims_ver.x_lut2_mux4
+Compiling module simprims_ver.LUT2
+Compiling module simprims_ver.OBUF
+Compiling module simprims_ver.x_lut3_mux8
+Compiling module simprims_ver.LUT3
+Compiling module simprims_ver.FDRE(XON="FALSE")
+Compiling module routed.controller
+Compiling module routed.alu
+Compiling module simprims_ver.MUXF7
+Compiling module routed.regfile
+Compiling module routed.datapath
+Compiling module routed.arm
+Compiling module simprims_ver.RAMS64E
+Compiling module routed.RAM64X1S_UNIQ_BASE_
+Compiling module routed.RAM64X1S_HD1
+Compiling module routed.RAM64X1S_HD2
+Compiling module routed.RAM64X1S_HD3
+Compiling module routed.RAM64X1S_HD4
+Compiling module routed.RAM64X1S_HD5
+Compiling module routed.RAM64X1S_HD6
+Compiling module routed.RAM64X1S_HD7
+Compiling module routed.RAM64X1S_HD8
+Compiling module routed.RAM64X1S_HD9
+Compiling module routed.RAM64X1S_HD10
+Compiling module routed.RAM64X1S_HD11
+Compiling module routed.RAM64X1S_HD12
+Compiling module routed.RAM64X1S_HD13
+Compiling module routed.RAM64X1S_HD14
+Compiling module routed.RAM64X1S_HD15
+Compiling module routed.RAM64X1S_HD16
+Compiling module routed.RAM64X1S_HD17
+Compiling module routed.RAM64X1S_HD18
+Compiling module routed.RAM64X1S_HD19
+Compiling module routed.RAM64X1S_HD20
+Compiling module routed.RAM64X1S_HD21
+Compiling module routed.RAM64X1S_HD22
+Compiling module routed.RAM64X1S_HD23
+Compiling module routed.RAM64X1S_HD24
+Compiling module routed.RAM64X1S_HD25
+Compiling module routed.RAM64X1S_HD26
+Compiling module routed.RAM64X1S_HD27
+Compiling module routed.RAM64X1S_HD28
+Compiling module routed.RAM64X1S_HD29
+Compiling module routed.RAM64X1S_HD30
+Compiling module routed.RAM64X1S_HD31
+Compiling module routed.dmem
+Compiling module routed.top
+Compiling module routed.zed_top
+Compiling module routed.board_tb
+Compiling module routed.glbl
+Built simulation snapshot post_sim
